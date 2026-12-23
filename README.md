@@ -13,7 +13,7 @@ Mostly TypeScript, React and Node.js. Occasionally Python and Go. Neovim, tmux a
 
 - [Nook](https://github.com/stavarengo/nook) · A self-hosted platform for small TypeScript apps.
 - [Folia](https://github.com/stavarengo/folia-kanban) · Kanban for Obsidian, built on plain Markdown.
-- [Ralph Wiggum Loop](https://github.com/stavarengo/ralph-wiggum-loop) · Autonomous coding loops for Claude Code.
 - [Expiring Quota First](https://github.com/stavarengo/CLIProxyAPI-Expiring-Quota-First) · Because unused quota doesn't roll over.
+- [Ralph Wiggum Loop](https://github.com/stavarengo/ralph-wiggum-loop) · Autonomous coding loops for Claude Code.
 
 [LinkedIn](https://www.linkedin.com/in/rafael-stavarengo/)
