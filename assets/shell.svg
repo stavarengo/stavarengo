@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="104" viewBox="0 0 1024 208" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+  <title>I type ssh homelab at the blue laptop prompt, then cat README.md at the amber homelab prompt.</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      #login { animation: type 1s steps(11) .3s backwards }
+      #local-cursor { animation: advance 1s steps(11) .3s backwards, enter 1.65s step-end }
+      #remote { animation: connect .18s ease-out 1.8s backwards }
+      #read { animation: type 1.2s steps(13) 2.2s backwards }
+      #remote-cursor { animation: advance 1.2s steps(13) 2.2s backwards }
+      @keyframes type { from { width: 0 } }
+      @keyframes advance { from { transform: translateX(0) } }
+      @keyframes enter { from { opacity: 1 } to { opacity: 0 } }
+      @keyframes connect { from { opacity: 0 } }
+    }
+  </style>
+  <defs>
+    <path id="context" d="M253-32H481L503 0 481 32H253Z"/>
+    <path id="label" d="M66-32H280L302 0 280 32H66Z"/>
+    <path id="badge" d="M9-32H73L95 0 73 32H9Q0 32 0 23V-23Q0-32 9-32Z"/>
+    <path id="arrow" d="M537-11 548 0 537 11" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <clipPath id="ssh"><rect id="login" y="-32" width="264" height="64"/></clipPath>
+    <clipPath id="cat"><rect id="read" y="-32" width="312" height="64"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="1022" height="206" rx="15" fill="#10161f" stroke="#303a48" stroke-width="2"/>
+  <g transform="translate(54 64)" color="#87d7ff">
+    <use href="#context" fill="#263142"/>
+    <use href="#label" fill="#194e76"/>
+    <use href="#badge" fill="currentColor"/>
+    <g fill="none" stroke="#0b314d" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="22" y="-16" width="34" height="26" rx="3"/>
+      <path d="M18 14h42M31-9l5 5-5 5M41 1h6"/>
+    </g>
+    <text x="192" y="11" font-size="33" font-weight="700" fill="#e1f4ff" text-anchor="middle">laptop</text>
+    <path fill="none" stroke="#bccbdb" stroke-linejoin="round" stroke-width="3" d="M334 12v-24h13l5 5h14v6M334 12l5-13h30l-4 13z"/>
+    <text x="383" y="11" font-size="33" fill="#e1e9f4">home</text>
+    <use href="#arrow"/>
+    <g transform="translate(584)" clip-path="url(#ssh)">
+      <text y="14" font-size="40" fill="#e3eaf3" textLength="264" lengthAdjust="spacingAndGlyphs">ssh homelab</text>
+    </g>
+    <g transform="translate(587)">
+      <rect id="local-cursor" y="-19" width="18" height="38" rx="2" fill="currentColor" opacity="0" transform="translate(264)"/>
+    </g>
+  </g>
+  <g id="remote" transform="translate(54 144)" color="#ffbd76">
+    <use href="#context" fill="#263142"/>
+    <use href="#label" fill="#80441e"/>
+    <use href="#badge" fill="currentColor"/>
+    <g fill="none" stroke="#4a250d" stroke-width="3.5" stroke-linecap="round">
+      <rect x="21" y="-16" width="36" height="13" rx="3"/>
+      <rect x="21" y="3" width="36" height="13" rx="3"/>
+      <path d="M29-9.5h1M29 9.5h1M43-9.5h6M43 9.5h6"/>
+    </g>
+    <text x="192" y="11" font-size="33" font-weight="700" fill="#fff0d9" text-anchor="middle">homelab</text>
+    <g transform="translate(4)" fill="#263142" stroke="#bccbdb" stroke-width="3.3">
+      <path d="M336-12v24M336 7q21-2 21-16" fill="none"/>
+      <circle cx="336" cy="-11" r="4.3"/>
+      <circle cx="336" cy="11" r="4.3"/>
+      <circle cx="357" cy="-11" r="4.3"/>
+    </g>
+    <text x="383" y="11" font-size="33" fill="#e1e9f4">main</text>
+    <use href="#arrow"/>
+    <g transform="translate(584)" clip-path="url(#cat)">
+      <text y="14" font-size="40" fill="#f3f6fb" textLength="312" lengthAdjust="spacingAndGlyphs">cat README.md</text>
+    </g>
+    <g transform="translate(587)">
+      <rect id="remote-cursor" y="-19" width="18" height="38" rx="2" fill="currentColor" transform="translate(312)"/>
+    </g>
+  </g>
+</svg>
