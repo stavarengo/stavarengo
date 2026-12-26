@@ -2,15 +2,27 @@
   <title>I type ssh homelab at the blue laptop prompt, then cat README.md at the amber homelab prompt.</title>
   <style>
     @media (prefers-reduced-motion: no-preference) {
-      #login { animation: type 1s steps(11) .3s backwards }
-      #local-cursor { animation: advance 1s steps(11) .3s backwards, enter 1.65s step-end }
-      #remote { animation: connect .18s ease-out 1.8s backwards }
-      #read { animation: type 1.2s steps(13) 2.2s backwards }
-      #remote-cursor { animation: advance 1.2s steps(13) 2.2s backwards }
-      @keyframes type { from { width: 0 } }
-      @keyframes advance { from { transform: translateX(0) } }
-      @keyframes enter { from { opacity: 1 } to { opacity: 0 } }
-      @keyframes connect { from { opacity: 0 } }
+      #login, #local-cursor { --start: -264px; animation: login 8s steps(11) infinite }
+      #local-cursor { animation-name: login, enter; animation-timing-function: steps(11), step-end }
+      #remote { animation: connect 8s ease-out infinite }
+      #read, #remote-cursor { --start: -312px; animation: read 8s steps(13) infinite }
+
+      @keyframes login {
+        0%, 4% { transform: translateX(var(--start)) }
+        16.5%, 100% { transform: translateX(0) }
+      }
+      @keyframes enter {
+        0% { opacity: 1 }
+        21%, 100% { opacity: 0 }
+      }
+      @keyframes connect {
+        0%, 22.5% { opacity: 0 }
+        25%, 100% { opacity: 1 }
+      }
+      @keyframes read {
+        0%, 27.5% { transform: translateX(var(--start)) }
+        42.5%, 100% { transform: translateX(0) }
+      }
     }
   </style>
   <defs>
@@ -38,7 +50,7 @@
       <text y="14" font-size="40" fill="#e3eaf3" textLength="264" lengthAdjust="spacingAndGlyphs">ssh homelab</text>
     </g>
     <g transform="translate(587)">
-      <rect id="local-cursor" y="-19" width="18" height="38" rx="2" fill="currentColor" opacity="0" transform="translate(264)"/>
+      <rect id="local-cursor" y="-19" width="18" height="38" rx="2" fill="currentColor" opacity="0" x="264"/>
     </g>
   </g>
   <g id="remote" transform="translate(54 144)" color="#ffbd76">
@@ -63,7 +75,7 @@
       <text y="14" font-size="40" fill="#f3f6fb" textLength="312" lengthAdjust="spacingAndGlyphs">cat README.md</text>
     </g>
     <g transform="translate(587)">
-      <rect id="remote-cursor" y="-19" width="18" height="38" rx="2" fill="currentColor" transform="translate(312)"/>
+      <rect id="remote-cursor" y="-19" width="18" height="38" rx="2" fill="currentColor" x="312"/>
     </g>
   </g>
 </svg>
